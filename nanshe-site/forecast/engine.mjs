@@ -72,6 +72,7 @@ export function energyGraph(dob,fromAge=17,toAge=80) {
 // Only calculated arcana/periods and topic identifiers should be sent to a model.
 // Do not forward a raw date of birth or other identifying details to an external model.
 export function modelContext(dob,y) {
-  return {method:'NANSHE symbolic forecast',annual:annual(dob,y),
+  const {birthday, ...derived}=annual(dob,y);
+  return {method:'NANSHE symbolic forecast',annual:derived,
     disclaimer:'Символическая интерпретация для самоанализа, не достоверный прогноз событий.'};
 }
