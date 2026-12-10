@@ -36,3 +36,6 @@
 @media(min-width:561px) and (max-width:790px){.sphere-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sphere-card:last-child{grid-column:1/-1}}
 @media(max-width:560px){.sphere-grid{grid-template-columns:1fr;gap:12px}.sphere-card{padding:18px 17px;gap:9px;border-radius:17px}.sphere-card .sphere-symbol{font-size:28px}.sphere-card:last-child{grid-column:auto}.sphere-name{font-size:23px}.sphere-summary,.sphere-question{font-size:14px}}
 @media(prefers-reduced-motion:reduce){.hero-moon,.hero-mist{animation:none!important}}
+
+/* Local symbolic forecast calculator */
+.forecast-card{max-width:760px;margin:0 auto}.forecast-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}.forecast-values[hidden]{display:none}.forecast-value{border:1px solid #d5b79c;border-radius:16px;background:#fff9f3;padding:18px 10px;text-align:center;display:flex;flex-direction:column;gap:6px;color:#51364c}.forecast-value strong{font:clamp(36px,7vw,58px)/1 Georgia,serif;color:#754e37}.forecast-value span,.forecast-value small{font:14px/1.4 system-ui,sans-serif}.forecast-value small{color:#765d6d}#forecast-error{color:#8e3945;font-size:14px}#forecast-error:empty{display:none}
